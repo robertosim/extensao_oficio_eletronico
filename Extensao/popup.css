@@ -1,0 +1,92 @@
+body {
+    width: 260px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 15px 15px 5px 15px;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+h3 {
+    margin-top: 0;
+    color: #0b1b3d;
+    border-bottom: 2px solid #e0e4ec;
+    padding-bottom: 8px;
+    font-size: 16px;
+}
+
+.status-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #666;
+}
+
+.badge {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+
+/* Cores de Status */
+.conectado { background-color: #d4edda; color: #155724; }
+.desconectado { background-color: #f8d7da; color: #721c24; }
+.ocioso { background-color: #e2e3e5; color: #383d41; }
+.executando { background-color: #cce5ff; color: #004085; }
+.download { background-color: #fff3cd; color: #856404; }
+
+/* Estilização do Footer do Painel */
+.footer-desenvolvedor {
+    margin-top: 15px;
+    border-top: 1px solid #e0e4ec;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #0b1b3d;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+.links-contato {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.link-item {
+    font-size: 12px;
+    color: #0b1b3d;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.link-item:hover {
+    text-decoration: underline;
+}
+
+.icon-email, .icon-whatsapp {
+    font-size: 13px;
+}

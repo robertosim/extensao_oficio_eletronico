@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Automação Matrícula ONR",
+  "version": "1.4",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.oficioeletronico.com.br/*",
+    "http://localhost:5000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.oficioeletronico.com.br/Servicos/Matriculas/IndexMatVM2*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
